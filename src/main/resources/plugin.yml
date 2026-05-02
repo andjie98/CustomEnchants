@@ -1,0 +1,36 @@
+name: CustomEnchants
+version: ${project.version}
+description: 自定义附魔插件 - 为服务器添加 13 种全新附魔
+author: andjie
+main: com.andjie.customenchants.CustomEnchantsPlugin
+
+commands:
+  customenchant:
+    description: 自定义附魔主命令
+    aliases: [ce, customench]
+    usage: |
+      /<command> help - 查看帮助
+      /<command> list - 查看所有附魔列表
+      /<command> gui - 打开附魔GUI
+      /<command> enchant <附魔> <等级> - 给手中物品添加附魔
+      /<command> reload - 重载配置文件
+
+permissions:
+  customenchants.*:
+    description: 所有权限
+    default: op
+    children:
+      customenchants.use: true
+      customenchants.admin: true
+  customenchants.use:
+    description: 允许使用 /ce 查看帮助和列表
+    default: true
+  customenchants.gui:
+    description: 允许打开附魔GUI
+    default: true
+  customenchants.enchant:
+    description: 允许使用 /ce enchant 命令
+    default: op
+  customenchants.reload:
+    description: 允许重载配置文件
+    default: op

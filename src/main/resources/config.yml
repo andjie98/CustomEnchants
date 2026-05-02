@@ -1,0 +1,208 @@
+# ==========================================
+# CustomEnchants 插件配置文件
+# 版本: 1.0.0
+# ==========================================
+
+# 附魔效果设置
+enchantments:
+
+  lightning_strike:
+    enabled: true
+    name: "雷霆"
+    max_level: 3
+    proc_chance: 0.12
+    cooldown: 5
+    description: "攻击时有概率召唤闪电劈中目标"
+    applicable_items:
+      - DIAMOND_SWORD
+      - IRON_SWORD
+      - GOLD_SWORD
+      - STONE_SWORD
+      - WOOD_SWORD
+
+  life_steal:
+    enabled: true
+    name: "生命偷取"
+    max_level: 4
+    proc_chance: 0.20
+    cooldown: 0
+    description: "造成伤害时按比例恢复生命"
+    applicable_items:
+      - DIAMOND_SWORD
+      - IRON_SWORD
+      - GOLD_SWORD
+      - STONE_SWORD
+      - WOOD_SWORD
+
+  explosive_shot:
+    enabled: true
+    name: "爆破射击"
+    max_level: 2
+    proc_chance: 0.25
+    cooldown: 3
+    description: "射出的箭矢命中时产生爆炸"
+    applicable_items:
+      - BOW
+
+  telepathy:
+    enabled: true
+    name: "末影背包"
+    max_level: 1
+    proc_chance: 1.0
+    cooldown: 0
+    description: "挖掘方块时掉落物直接进入背包"
+    applicable_items:
+      - DIAMOND_PICKAXE
+      - IRON_PICKAXE
+      - DIAMOND_AXE
+      - IRON_AXE
+      - DIAMOND_SHOVEL
+      - IRON_SHOVEL
+
+  frozen_step:
+    enabled: true
+    name: "冰霜行者"
+    max_level: 2
+    proc_chance: 1.0
+    cooldown: 1
+    description: "走过水面时结冰，方便行走"
+    applicable_items:
+      - DIAMOND_BOOTS
+      - IRON_BOOTS
+      - GOLD_BOOTS
+      - LEATHER_BOOTS
+      - CHAINMAIL_BOOTS
+
+  venomous:
+    enabled: true
+    name: "剧毒"
+    max_level: 3
+    proc_chance: 0.18
+    cooldown: 2
+    description: "攻击附加中毒效果"
+    applicable_items:
+      - DIAMOND_SWORD
+      - IRON_SWORD
+      - GOLD_SWORD
+      - STONE_SWORD
+      - WOOD_SWORD
+
+  soulbound:
+    enabled: true
+    name: "灵魂绑定"
+    max_level: 1
+    proc_chance: 1.0
+    cooldown: 0
+    description: "死亡时该物品不会掉落（保留在背包）"
+    applicable_items:
+      - "*"
+
+  chain_lightning:
+    enabled: true
+    name: "链式闪电"
+    max_level: 3
+    proc_chance: 0.20
+    cooldown: 2
+    description: "攻击时闪电链弹射到附近多个敌人"
+    applicable_items:
+      - DIAMOND_SWORD
+      - IRON_SWORD
+
+  critical_strike:
+    enabled: true
+    name: "毁灭性打击"
+    max_level: 3
+    proc_chance: 0.15
+    cooldown: 0
+    description: "概率造成多倍伤害（1.5x/2.0x/2.5x）"
+    applicable_items:
+      - DIAMOND_SWORD
+      - IRON_SWORD
+      - DIAMOND_AXE
+
+  shadow_strike:
+    enabled: true
+    name: "影袭"
+    max_level: 1
+    proc_chance: 0.25
+    cooldown: 8
+    description: "攻击时传送至目标背后并造成额外伤害"
+    applicable_items:
+      - DIAMOND_SWORD
+      - IRON_SWORD
+
+  void_walker:
+    enabled: true
+    name: "虚空行者"
+    max_level: 1
+    proc_chance: 1.0
+    cooldown: 30
+    description: "掉入虚空时传送回安全位置（出生点）"
+    applicable_items:
+      - DIAMOND_BOOTS
+      - IRON_BOOTS
+      - GOLD_BOOTS
+      - LEATHER_BOOTS
+      - CHAINMAIL_BOOTS
+
+  experience_harvest:
+    enabled: true
+    name: "经验收割"
+    max_level: 3
+    proc_chance: 1.0
+    cooldown: 0
+    description: "击杀生物和挖掘矿物时获得额外经验"
+    applicable_items:
+      - DIAMOND_SWORD
+      - IRON_SWORD
+      - DIAMOND_PICKAXE
+      - IRON_PICKAXE
+
+  magnetic:
+    enabled: true
+    name: "磁性"
+    max_level: 3
+    proc_chance: 1.0
+    cooldown: 0
+    description: "自动吸引附近掉落物到身边（靴子）"
+    applicable_items:
+      - DIAMOND_BOOTS
+      - IRON_BOOTS
+      - GOLD_BOOTS
+      - LEATHER_BOOTS
+      - CHAINMAIL_BOOTS
+
+# GUI 设置
+gui:
+  title: "&8&l自定义附魔"
+  rows: 3
+  # 附魔物品在GUI中的材质
+  filler_material: STAINED_GLASS_PANE
+
+# 提示消息设置
+messages:
+  prefix: "&7[&b自定义附魔&7] "
+  no_permission: "&c你没有权限执行此命令！"
+  enchant_success: "&a成功为 {item} 添加 {enchant} {level}！"
+  enchant_fail: "&c附魔失败！原因: {reason}"
+  invalid_enchant: "&c未找到附魔: {enchant}"
+  max_level_reached: "&c该物品的 {enchant} 已达到最大等级！"
+  config_reloaded: "&a配置文件已重载！"
+  help_header: "&6===== &b自定义附魔 帮助 &6====="
+  help_list: "&e/{cmd} list &f- 查看所有附魔列表"
+  help_gui: "&e/{cmd} gui &f- 打开附魔GUI"
+  help_enchant: "&e/{cmd} enchant <附魔> <等级> &f- 为手中物品添加附魔"
+  help_reload: "&e/{cmd} reload &f- 重载配置"
+
+# 粒子效果设置
+particles:
+  enabled: true
+  lightning_strike: true
+  frozen_step: true
+
+# 音效设置
+sounds:
+  enabled: true
+  enchant_apply: BLOCK_ANVIL_USE
+  gui_open: BLOCK_CHEST_OPEN
+  lightning_strike: ENTITY_LIGHTNING_THUNDER
